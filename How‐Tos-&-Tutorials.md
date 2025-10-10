@@ -1,0 +1,5 @@
+- Getting Started Guide – from cloning repo to running first node
+- Running in Simulation – step-by-step
+- Adding a New Node – best practices and examples
+- Debugging & Logging – how to use tools like rqt_graph, ros2 topic echo, etc.
+- Deploying to Rover – checklist before field testing
